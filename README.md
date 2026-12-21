@@ -1,4 +1,4 @@
-# Hi, I'm Utkarsh Singh 
+
 
 <p align="center">
   <img src="./terminal-profile.svg" width="100%" alt="Utkarsh Singh terminal introduction"/>
@@ -12,4 +12,4 @@
 
 ### Tech Stack
 
-Python · Django · C++ · JavaScript · PostgreSQL · Docker · AWS
+Python · Django · FastAPI · C++ · JavaScript · PostgreSQL · Docker · AWS
