@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">Utkarsh Singh terminal profile</title>
+<desc id="desc">A dark Bash terminal with a typing animation introducing Utkarsh Singh.</desc>
+<style>
+  .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 22px; }
+  .muted { fill: #e8e8e8; }
+  .purple { fill: #b9a0f5; }
+  .green { fill: #8fd6a5; }
+  .typed { opacity: 0; clip-path: inset(0 100% 0 0); animation: type 1.25s steps(38,end) forwards; }
+  .l1 { animation-delay: .35s; }
+  .l2 { animation-delay: 1.9s; }
+  .l3 { animation-delay: 3.35s; }
+  .l4 { animation-delay: 4.65s; }
+  .l5 { animation-delay: 5.85s; }
+  .l6 { animation-delay: 7.05s; }
+  .l7 { animation-delay: 8.25s; }
+  @keyframes type {
+    0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+    100% { opacity: 1; clip-path: inset(0 0 0 0); }
+  }
+  .cursor { animation: blink 1s steps(2,start) infinite; }
+  @keyframes blink { to { visibility: hidden; } }
+</style>
+<rect width="1000" height="540" rx="26" fill="#101010"/>
+<circle cx="32" cy="34" r="10" fill="#ff5f57"/>
+<circle cx="62" cy="34" r="10" fill="#febc2e"/>
+<circle cx="92" cy="34" r="10" fill="#28c840"/>
+<rect x="20" y="82" width="960" height="438" rx="34" fill="#414141"/>
+<text x="55" y="126" fill="#f2f2f2" font-family="Arial, sans-serif" font-size="23">‹/›</text>
+<text x="100" y="126" fill="#f2f2f2" font-family="Arial, sans-serif" font-size="22">Bash</text>
+<g class="mono">
+  <text x="55" y="184" class="muted">$</text>
+  <text x="83" y="184" class="purple typed l1">./about.sh</text>
+  <text x="55" y="244" class="purple typed l2">Hello, World!</text>
+  <text x="55" y="280" class="green typed l3">I'm Utkarsh Singh.</text>
+  <text x="55" y="346" class="green typed l4">&gt; Building scalable backend systems</text>
+  <text x="55" y="382" class="green typed l5">&gt; Exploring Cloud &amp; DevOps</text>
+  <text x="55" y="418" class="green typed l6">&gt; Contributing to Open Source</text>
+  <text x="55" y="474" class="green typed l7">$ echo $MOTTO</text>
+  <text x="55" y="508" class="green">"Build. Break. Learn. Repeat."</text>
+  <rect class="green cursor" x="484" y="490" width="12" height="23"/>
+</g>
+</svg>
