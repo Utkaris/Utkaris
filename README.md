@@ -6,9 +6,7 @@
 
 ### About Me
 
-- Backend Developer
-- Exploring Cloud & DevOps
-- Open Source Contributor
+I'm a developer who enjoys understanding how things work under the hood and building solutions to real-world problems. I love exploring new technologies, solving challenging problems, and contributing to open source.
 
 ### Tech Stack
 
