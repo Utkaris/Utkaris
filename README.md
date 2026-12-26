@@ -8,10 +8,26 @@
 
 I'm a developer who enjoys understanding how things work under the hood and building solutions to real-world problems. I love exploring new technologies, solving challenging problems, and contributing to open source.
 
-### Tech Stack
+## Tech Stack
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,go,js,django,fastapi,postgres,linux,docker,kubernetes,aws,git,github,redis,rabbitmq,kafka,nginx,grafana&perline=8" />
-  </a>
-</p>
+### Languages
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,go,cpp,js&perline=8](https://skillicons.dev/icons?i=python,go,cpp,js\&perline=8)" />
+\</p>
+
+### Backend Development
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=django,fastapi,postgres,mongodb,redis,kafka,rabbitmq&perline=8](https://skillicons.dev/icons?i=django,fastapi,postgres,mongodb,redis,kafka,rabbitmq\&perline=8)" /> \</p>
+
+### Cloud & Infrastructure
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,grafana,prometheus&perline=8](https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,grafana,prometheus\&perline=8)" />
+\</p>
+
+### Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode&perline=8](https://skillicons.dev/icons?i=git,github,postman,vscode\&perline=8)" />
+\</p>
