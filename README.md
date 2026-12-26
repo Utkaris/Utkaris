@@ -10,4 +10,8 @@ I'm a developer who enjoys understanding how things work under the hood and buil
 
 ### Tech Stack
 
-Python · Django · FastAPI · C++ · JavaScript · PostgreSQL · Docker · AWS
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,cpp,go,js,django,fastapi,postgres,linux,docker,kubernetes,aws,git,github,redis,rabbitmq,kafka,nginx,grafana&perline=8" />
+  </a>
+</p>
